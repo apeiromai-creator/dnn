@@ -1,2 +1,2 @@
-# dnn
+# DNN
 Generalization in DNN
