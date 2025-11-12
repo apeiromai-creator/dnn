@@ -7,7 +7,7 @@
     <meta http-equiv="refresh" content="0; url=https://example.com/your-final-url">
     <script>
         // Backup redirect using JavaScript
-        window.location.href = "https://example.com/your-final-url";
+        window.location.href = "https://arxiv.org/pdf/2405.#-coming-soon";
     </script>
 </head>
 <body>
